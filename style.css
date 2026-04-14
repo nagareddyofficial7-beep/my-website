@@ -1,0 +1,10 @@
+style.css
+body {
+    background-color: #f4f4f4;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: rgb(255, 0, 0);
+}
